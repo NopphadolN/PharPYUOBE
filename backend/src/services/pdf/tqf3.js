@@ -111,7 +111,7 @@ footerTemplate: `
 
   margin: {
     top: '90px',     
-    bottom: '70px',
+    bottom: '80px',
     left: '0.9in',
     right: '0.8in'
   }
